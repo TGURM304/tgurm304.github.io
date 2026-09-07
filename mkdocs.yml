@@ -3,7 +3,16 @@ site_name: TGURM304
 repo_name: TGURM304.github.io
 repo_url: https://github.com/TGURM304/tgurm304.github.io
 
-copyright: Copyright &copy; 2025 TGURM304
+copyright: Copyright &copy; 2026 TGURM304
+
+nav:
+  - 首页: index.md
+  - 实验室招新: recruitment.md
+  - 环境配置:
+      - CLion + STM32CubeMX 环境配置: embedded/clion-cubemx.md
+
+exclude_docs: |
+  /trobot/
 
 theme:
   name: material
@@ -60,19 +69,39 @@ theme:
         name: Switch to system preference
 
 markdown_extensions:
-  - pymdownx.highlight:
-      auto_title: true
-      anchor_linenums: true
-      linenums: true
-      line_spans: __span
-      pygments_lang_class: true
+
+  # Python Markdown
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
   - toc:
       permalink: true
+
+  # Python Markdown Extensions
   - pymdownx.arithmatex:
       generic: true
+  - pymdownx.betterem:
+      # Allow asterisk emphasis directly next to Chinese text.
+      smart_enable: underscore
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight
   - pymdownx.inlinehilite
-  - pymdownx.snippets
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
   - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
 
 plugins:
   - glightbox
@@ -89,7 +118,9 @@ plugins:
 #     - icon: fontawesome/brands/github
 #       link: https://github.com/TGURM304/tgurm304.github.io
 
+extra_css:
+  - static/css/recruitment.css
+
 extra_javascript:
   - static/js/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
-

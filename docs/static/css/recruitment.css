@@ -1,0 +1,111 @@
+.md-typeset .recruitment-media {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  margin: 24px 0;
+}
+
+.md-typeset .recruitment-media figure {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+}
+
+.md-typeset .recruitment-media figure p {
+  margin: 0;
+}
+
+.md-typeset .recruitment-media img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 640px;
+  margin: 0 auto;
+}
+
+.md-typeset .recruitment-media figcaption {
+  margin: 12px 0 0;
+  color: var(--md-default-fg-color--light);
+  font-style: normal;
+}
+
+@media (max-width: 600px) {
+  .md-typeset .recruitment-media {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  .md-typeset .recruitment-media img {
+    max-height: none;
+  }
+}
+
+/* Keep recruitment tables stable as text changes or tab panels switch. */
+.md-typeset .recruitment-table {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+}
+
+.md-typeset .recruitment-table table {
+  display: table;
+  width: 100%;
+  overflow: visible;
+  table-layout: fixed;
+}
+
+.md-typeset .recruitment-table th,
+.md-typeset .recruitment-table td {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.md-typeset .recruitment-table--events th:first-child,
+.md-typeset .recruitment-table--events td:first-child {
+  width: 34%;
+}
+
+.md-typeset .recruitment-table--groups th:first-child,
+.md-typeset .recruitment-table--groups td:first-child {
+  width: 18%;
+}
+
+.md-typeset .recruitment-table--schedule table,
+.md-typeset .recruitment-table--courses table {
+  min-width: 560px;
+}
+
+.md-typeset .recruitment-table--schedule th:nth-child(1),
+.md-typeset .recruitment-table--schedule td:nth-child(1) {
+  width: 20%;
+}
+
+.md-typeset .recruitment-table--schedule th:nth-child(2),
+.md-typeset .recruitment-table--schedule td:nth-child(2) {
+  width: 25%;
+}
+
+.md-typeset .recruitment-table--schedule th:nth-child(3),
+.md-typeset .recruitment-table--schedule td:nth-child(3) {
+  width: 55%;
+}
+
+.md-typeset .recruitment-table--courses th:nth-child(1),
+.md-typeset .recruitment-table--courses td:nth-child(1),
+.md-typeset .recruitment-table--courses th:nth-child(3),
+.md-typeset .recruitment-table--courses td:nth-child(3) {
+  width: 22%;
+}
+
+.md-typeset .recruitment-table--courses th:nth-child(2),
+.md-typeset .recruitment-table--courses td:nth-child(2) {
+  width: 56%;
+}
+
+.md-typeset .recruitment-table--assessment th:first-child,
+.md-typeset .recruitment-table--assessment td:first-child {
+  width: 27%;
+}
